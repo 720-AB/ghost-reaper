@@ -1,5 +1,3 @@
-### `ghost-reaper/README.md`
-```markdown
 # ghost-reaper
 
 ![ghost-reaper banner](ghost-reaper.jpg)
